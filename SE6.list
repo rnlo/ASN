@@ -1,7 +1,7 @@
 # 🇸🇪SEASN Generated from https://bgp.he.net/country/SE
-# Updated at UTC 2026-11-28 16:29:36
+# Updated at UTC 2026-11-29 16:37:04
 # IPv6 Only
-# Total lines: 377
+# Total lines: 376
 # https://github.com/rnlo/ASN
 IP-ASN,39351
 IP-ASN,1299
@@ -348,7 +348,6 @@ IP-ASN,199656
 IP-ASN,199564
 IP-ASN,199470
 IP-ASN,198911
-IP-ASN,198538
 IP-ASN,197854
 IP-ASN,197784
 IP-ASN,197670

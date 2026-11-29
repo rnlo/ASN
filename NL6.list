@@ -1,7 +1,7 @@
 # 🇳🇱NLASN Generated from https://bgp.he.net/country/NL
-# Updated at UTC 2026-11-28 16:29:05
+# Updated at UTC 2026-11-29 16:36:35
 # IPv6 Only
-# Total lines: 726
+# Total lines: 725
 # https://github.com/rnlo/ASN
 IP-ASN,49544
 IP-ASN,15830
@@ -311,7 +311,6 @@ IP-ASN,213687
 IP-ASN,199408
 IP-ASN,2830
 IP-ASN,201176
-IP-ASN,25181
 IP-ASN,201404
 IP-ASN,198012
 IP-ASN,12315
