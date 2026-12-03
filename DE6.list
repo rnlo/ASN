@@ -1,7 +1,7 @@
 # 🇩🇪DEASN Generated from https://bgp.he.net/country/DE
-# Updated at UTC 2026-11-30 20:36:58
+# Updated at UTC 2026-12-03 09:33:44
 # IPv6 Only
-# Total lines: 1757
+# Total lines: 1756
 # https://github.com/rnlo/ASN
 IP-ASN,24940
 IP-ASN,5405
@@ -687,7 +687,6 @@ IP-ASN,207921
 IP-ASN,207775
 IP-ASN,207686
 IP-ASN,20755
-IP-ASN,207498
 IP-ASN,207436
 IP-ASN,207297
 IP-ASN,207289

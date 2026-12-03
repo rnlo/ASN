@@ -1,7 +1,7 @@
 # 🇷🇺RUASN Generated from https://bgp.he.net/country/RU
-# Updated at UTC 2026-11-30 20:36:48
+# Updated at UTC 2026-12-03 09:33:37
 # IPv4 Only
-# Total lines: 4970
+# Total lines: 4971
 # https://github.com/rnlo/ASN
 IP-ASN,3216
 IP-ASN,20485
@@ -121,6 +121,7 @@ IP-ASN,43404
 IP-ASN,42511
 IP-ASN,35810
 IP-ASN,35048
+IP-ASN,12773
 IP-ASN,57629
 IP-ASN,48282
 IP-ASN,211609
