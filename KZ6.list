@@ -1,7 +1,7 @@
 # 🇰🇿KZASN Generated from https://bgp.he.net/country/KZ
-# Updated at UTC 2026-12-04 16:33:17
+# Updated at UTC 2026-12-05 16:42:54
 # IPv6 Only
-# Total lines: 59
+# Total lines: 58
 # https://github.com/rnlo/ASN
 IP-ASN,9198
 IP-ASN,41798
@@ -36,7 +36,6 @@ IP-ASN,29355
 IP-ASN,25534
 IP-ASN,51833
 IP-ASN,42770
-IP-ASN,39221
 IP-ASN,35673
 IP-ASN,207966
 IP-ASN,207304

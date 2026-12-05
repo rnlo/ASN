@@ -1,6 +1,6 @@
 # 🇬🇧GBASN Generated from https://bgp.he.net/country/GB
-# Updated at UTC 2026-12-04 16:30:53
-# Total lines: 2277
+# Updated at UTC 2026-12-05 16:40:25
+# Total lines: 2276
 # https://github.com/rnlo/ASN
 IP-ASN,8801
 IP-ASN,4455
@@ -1686,7 +1686,6 @@ IP-ASN,216338
 IP-ASN,216311
 IP-ASN,216186
 IP-ASN,216149
-IP-ASN,216127
 IP-ASN,216121
 IP-ASN,216036
 IP-ASN,216026
