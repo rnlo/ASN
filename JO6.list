@@ -1,7 +1,7 @@
 # 🇯🇴JOASN Generated from https://bgp.he.net/country/JO
-# Updated at UTC 2026-12-07 21:12:37
+# Updated at UTC 2026-12-08 19:56:24
 # IPv6 Only
-# Total lines: 11
+# Total lines: 13
 # https://github.com/rnlo/ASN
 IP-ASN,211826
 IP-ASN,39526
@@ -14,3 +14,5 @@ IP-ASN,50670
 IP-ASN,8934
 IP-ASN,44702
 IP-ASN,208148
+IP-ASN,38968
+IP-ASN,218939

@@ -1,7 +1,8 @@
 # 🇲🇫MFASN Generated from https://bgp.he.net/country/MF
-# Updated at UTC 2026-12-07 21:15:41
+# Updated at UTC 2026-12-08 19:59:30
 # IPv4 Only
-# Total lines: 2
+# Total lines: 3
 # https://github.com/rnlo/ASN
 IP-ASN,393894
+IP-ASN,988
 IP-ASN,395916

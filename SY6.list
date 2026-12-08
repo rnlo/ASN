@@ -1,6 +1,11 @@
 # 🇸🇾SYASN Generated from https://bgp.he.net/country/SY
-# Updated at UTC 2026-12-07 21:16:07
+# Updated at UTC 2026-12-08 20:00:00
 # IPv6 Only
-# Total lines: 1
+# Total lines: 6
 # https://github.com/rnlo/ASN
 IP-ASN,214707
+IP-ASN,203862
+IP-ASN,29386
+IP-ASN,216472
+IP-ASN,48065
+IP-ASN,218994

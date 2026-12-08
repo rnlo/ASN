@@ -1,15 +1,15 @@
 # 🇲🇳MNASN Generated from https://bgp.he.net/country/MN
-# Updated at UTC 2026-12-07 21:12:13
+# Updated at UTC 2026-12-08 19:56:01
 # IPv6 Only
-# Total lines: 17
+# Total lines: 18
 # https://github.com/rnlo/ASN
 IP-ASN,55805
 IP-ASN,45204
 IP-ASN,17882
 IP-ASN,9484
-IP-ASN,56301
 IP-ASN,58439
 IP-ASN,10076
+IP-ASN,56301
 IP-ASN,142539
 IP-ASN,133453
 IP-ASN,10219
@@ -19,4 +19,5 @@ IP-ASN,152337
 IP-ASN,134356
 IP-ASN,134074
 IP-ASN,10109
+IP-ASN,58598
 IP-ASN,141681

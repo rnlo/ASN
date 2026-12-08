@@ -1,15 +1,16 @@
 # 🇱🇾LYASN Generated from https://bgp.he.net/country/LY
-# Updated at UTC 2026-12-07 21:13:16
+# Updated at UTC 2026-12-08 19:57:03
 # IPv6 Only
-# Total lines: 11
+# Total lines: 12
 # https://github.com/rnlo/ASN
 IP-ASN,37558
 IP-ASN,37284
 IP-ASN,21003
-IP-ASN,329263
+IP-ASN,328539
 IP-ASN,329090
 IP-ASN,328200
 IP-ASN,328073
+IP-ASN,329263
 IP-ASN,329027
 IP-ASN,328733
 IP-ASN,328619

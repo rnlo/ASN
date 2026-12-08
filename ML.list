@@ -1,6 +1,6 @@
 # 🇲🇱MLASN Generated from https://bgp.he.net/country/ML
-# Updated at UTC 2026-12-07 21:15:01
-# Total lines: 6
+# Updated at UTC 2026-12-08 19:58:45
+# Total lines: 7
 # https://github.com/rnlo/ASN
 IP-ASN,36864
 IP-ASN,30985
@@ -8,3 +8,4 @@ IP-ASN,21271
 IP-ASN,328253
 IP-ASN,328318
 IP-ASN,328284
+IP-ASN,328277
