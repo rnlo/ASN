@@ -1,5 +1,5 @@
 # 🇱🇺LUASN Generated from https://bgp.he.net/country/LU
-# Updated at UTC 2026-12-08 19:55:23
+# Updated at UTC 2026-12-09 22:59:11
 # IPv6 Only
 # Total lines: 58
 # https://github.com/rnlo/ASN
@@ -19,7 +19,6 @@ IP-ASN,24611
 IP-ASN,44295
 IP-ASN,197692
 IP-ASN,200129
-IP-ASN,213216
 IP-ASN,60391
 IP-ASN,206610
 IP-ASN,25273
@@ -47,6 +46,7 @@ IP-ASN,41273
 IP-ASN,212882
 IP-ASN,210103
 IP-ASN,61327
+IP-ASN,213216
 IP-ASN,15814
 IP-ASN,43719
 IP-ASN,42848
