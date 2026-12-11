@@ -1,11 +1,11 @@
 # 🇲🇩MDASN Generated from https://bgp.he.net/country/MD
-# Updated at UTC 2026-12-09 22:58:01
+# Updated at UTC 2026-12-11 00:52:16
 # IPv6 Only
-# Total lines: 36
+# Total lines: 37
 # https://github.com/rnlo/ASN
 IP-ASN,60602
-IP-ASN,1547
 IP-ASN,8926
+IP-ASN,1547
 IP-ASN,25454
 IP-ASN,25455
 IP-ASN,43289
@@ -38,4 +38,5 @@ IP-ASN,200211
 IP-ASN,199417
 IP-ASN,12450
 IP-ASN,219488
+IP-ASN,217870
 IP-ASN,205884

@@ -1,5 +1,5 @@
 # 🇬🇹GTASN Generated from https://bgp.he.net/country/GT
-# Updated at UTC 2026-12-09 23:00:15
+# Updated at UTC 2026-12-11 00:54:02
 # IPv6 Only
 # Total lines: 44
 # https://github.com/rnlo/ASN
@@ -17,10 +17,10 @@ IP-ASN,52286
 IP-ASN,272061
 IP-ASN,270036
 IP-ASN,269964
-IP-ASN,266755
+IP-ASN,269923
 IP-ASN,273152
 IP-ASN,272012
-IP-ASN,269923
+IP-ASN,266755
 IP-ASN,263714
 IP-ASN,263218
 IP-ASN,20299

@@ -1,5 +1,5 @@
 # 🇱🇻LVASN Generated from https://bgp.he.net/country/LV
-# Updated at UTC 2026-12-09 22:57:12
+# Updated at UTC 2026-12-11 00:51:37
 # IPv6 Only
 # Total lines: 72
 # https://github.com/rnlo/ASN
@@ -22,13 +22,13 @@ IP-ASN,35407
 IP-ASN,12847
 IP-ASN,34073
 IP-ASN,211381
-IP-ASN,43317
 IP-ASN,29600
 IP-ASN,219443
 IP-ASN,20910
 IP-ASN,52173
 IP-ASN,51955
 IP-ASN,47485
+IP-ASN,43317
 IP-ASN,39900
 IP-ASN,218731
 IP-ASN,201269

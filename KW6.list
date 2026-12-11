@@ -1,7 +1,7 @@
 # 🇰🇼KWASN Generated from https://bgp.he.net/country/KW
-# Updated at UTC 2026-12-09 23:00:10
+# Updated at UTC 2026-12-11 00:53:59
 # IPv6 Only
-# Total lines: 11
+# Total lines: 12
 # https://github.com/rnlo/ASN
 IP-ASN,43852
 IP-ASN,29357
@@ -10,6 +10,7 @@ IP-ASN,3225
 IP-ASN,47589
 IP-ASN,9155
 IP-ASN,42961
+IP-ASN,6412
 IP-ASN,25122
 IP-ASN,50475
 IP-ASN,202414
