@@ -1,5 +1,5 @@
 # 🇨🇱CLASN Generated from https://bgp.he.net/country/CL
-# Updated at UTC 2026-12-12 00:58:43
+# Updated at UTC 2026-12-12 23:31:19
 # IPv6 Only
 # Total lines: 144
 # https://github.com/rnlo/ASN
@@ -12,6 +12,7 @@ IP-ASN,14259
 IP-ASN,263702
 IP-ASN,7004
 IP-ASN,61503
+IP-ASN,11340
 IP-ASN,6429
 IP-ASN,27901
 IP-ASN,266771
@@ -21,7 +22,6 @@ IP-ASN,19338
 IP-ASN,272022
 IP-ASN,265662
 IP-ASN,22860
-IP-ASN,11340
 IP-ASN,7418
 IP-ASN,52341
 IP-ASN,265703

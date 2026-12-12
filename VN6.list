@@ -1,7 +1,7 @@
 # 🇻🇳VNASN Generated from https://bgp.he.net/country/VN
-# Updated at UTC 2026-12-12 00:58:08
+# Updated at UTC 2026-12-12 23:30:39
 # IPv6 Only
-# Total lines: 260
+# Total lines: 261
 # https://github.com/rnlo/ASN
 IP-ASN,18403
 IP-ASN,45899
@@ -239,6 +239,7 @@ IP-ASN,135963
 IP-ASN,135959
 IP-ASN,135951
 IP-ASN,135934
+IP-ASN,135923
 IP-ASN,135921
 IP-ASN,135906
 IP-ASN,133056
