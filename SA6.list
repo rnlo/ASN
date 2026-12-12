@@ -1,5 +1,5 @@
 # 🇸🇦SAASN Generated from https://bgp.he.net/country/SA
-# Updated at UTC 2026-12-11 00:52:32
+# Updated at UTC 2026-12-12 00:59:59
 # IPv6 Only
 # Total lines: 65
 # https://github.com/rnlo/ASN
@@ -26,7 +26,6 @@ IP-ASN,49240
 IP-ASN,42428
 IP-ASN,42067
 IP-ASN,213473
-IP-ASN,210275
 IP-ASN,209342
 IP-ASN,203378
 IP-ASN,201771
@@ -34,6 +33,7 @@ IP-ASN,49474
 IP-ASN,43987
 IP-ASN,35338
 IP-ASN,3311
+IP-ASN,210275
 IP-ASN,59771
 IP-ASN,51975
 IP-ASN,49610

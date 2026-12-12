@@ -1,7 +1,7 @@
 # 🇫🇷FRASN Generated from https://bgp.he.net/country/FR
-# Updated at UTC 2026-12-11 00:49:47
+# Updated at UTC 2026-12-12 00:57:08
 # IPv6 Only
-# Total lines: 846
+# Total lines: 847
 # https://github.com/rnlo/ASN
 IP-ASN,35280
 IP-ASN,16276
@@ -759,6 +759,7 @@ IP-ASN,218326
 IP-ASN,218129
 IP-ASN,218013
 IP-ASN,217937
+IP-ASN,217863
 IP-ASN,216443
 IP-ASN,216430
 IP-ASN,216428

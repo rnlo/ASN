@@ -1,5 +1,5 @@
 # 🇨🇾CYASN Generated from https://bgp.he.net/country/CY
-# Updated at UTC 2026-12-11 00:52:46
+# Updated at UTC 2026-12-12 01:00:10
 # IPv6 Only
 # Total lines: 49
 # https://github.com/rnlo/ASN
@@ -15,10 +15,10 @@ IP-ASN,204453
 IP-ASN,51297
 IP-ASN,202448
 IP-ASN,15805
+IP-ASN,5504
 IP-ASN,212200
 IP-ASN,209231
 IP-ASN,203690
-IP-ASN,5504
 IP-ASN,44559
 IP-ASN,214273
 IP-ASN,209625

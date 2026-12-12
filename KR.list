@@ -1,5 +1,5 @@
 # 🇰🇷KRASN Generated from https://bgp.he.net/country/KR
-# Updated at UTC 2026-12-11 00:50:19
+# Updated at UTC 2026-12-12 00:57:38
 # Total lines: 901
 # https://github.com/rnlo/ASN
 IP-ASN,3786
@@ -101,7 +101,6 @@ IP-ASN,7560
 IP-ASN,7558
 IP-ASN,7557
 IP-ASN,55616
-IP-ASN,55609
 IP-ASN,4669
 IP-ASN,4665
 IP-ASN,4663
@@ -255,6 +254,7 @@ IP-ASN,55615
 IP-ASN,55613
 IP-ASN,55611
 IP-ASN,55610
+IP-ASN,55609
 IP-ASN,55608
 IP-ASN,55606
 IP-ASN,55605
