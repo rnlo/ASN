@@ -1,7 +1,7 @@
 # 🇦🇲AMASN Generated from https://bgp.he.net/country/AM
-# Updated at UTC 2026-12-13 23:42:29
+# Updated at UTC 2026-12-15 04:14:59
 # IPv6 Only
-# Total lines: 24
+# Total lines: 25
 # https://github.com/rnlo/ASN
 IP-ASN,49800
 IP-ASN,12297
@@ -19,6 +19,7 @@ IP-ASN,212552
 IP-ASN,16190
 IP-ASN,212183
 IP-ASN,51354
+IP-ASN,50635
 IP-ASN,214977
 IP-ASN,49037
 IP-ASN,44395
