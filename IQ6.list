@@ -1,7 +1,7 @@
 # 🇮🇶IQASN Generated from https://bgp.he.net/country/IQ
-# Updated at UTC 2026-12-15 04:14:09
+# Updated at UTC 2026-12-16 03:21:42
 # IPv6 Only
-# Total lines: 47
+# Total lines: 48
 # https://github.com/rnlo/ASN
 IP-ASN,21277
 IP-ASN,212250
@@ -30,6 +30,7 @@ IP-ASN,210513
 IP-ASN,206206
 IP-ASN,205254
 IP-ASN,211970
+IP-ASN,211908
 IP-ASN,211090
 IP-ASN,208324
 IP-ASN,206706
