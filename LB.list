@@ -1,6 +1,6 @@
 # 🇱🇧LBASN Generated from https://bgp.he.net/country/LB
-# Updated at UTC 2026-12-16 18:32:52
-# Total lines: 147
+# Updated at UTC 2026-12-17 14:46:33
+# Total lines: 148
 # https://github.com/rnlo/ASN
 IP-ASN,42020
 IP-ASN,9051
@@ -100,6 +100,7 @@ IP-ASN,24982
 IP-ASN,24892
 IP-ASN,219307
 IP-ASN,218539
+IP-ASN,218090
 IP-ASN,216159
 IP-ASN,215868
 IP-ASN,215650

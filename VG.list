@@ -1,6 +1,6 @@
 # 🇻🇬VGASN Generated from https://bgp.he.net/country/VG
-# Updated at UTC 2026-12-16 18:34:25
-# Total lines: 40
+# Updated at UTC 2026-12-17 14:48:11
+# Total lines: 41
 # https://github.com/rnlo/ASN
 IP-ASN,200612
 IP-ASN,401753
@@ -34,6 +34,7 @@ IP-ASN,47191
 IP-ASN,46088
 IP-ASN,402986
 IP-ASN,402246
+IP-ASN,218105
 IP-ASN,214916
 IP-ASN,209929
 IP-ASN,202826

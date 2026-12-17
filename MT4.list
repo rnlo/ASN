@@ -1,5 +1,5 @@
 # 🇲🇹MTASN Generated from https://bgp.he.net/country/MT
-# Updated at UTC 2026-12-16 18:34:12
+# Updated at UTC 2026-12-17 14:47:56
 # IPv4 Only
 # Total lines: 44
 # https://github.com/rnlo/ASN
@@ -7,10 +7,10 @@ IP-ASN,12709
 IP-ASN,15735
 IP-ASN,20521
 IP-ASN,33874
+IP-ASN,56805
 IP-ASN,51840
 IP-ASN,47171
 IP-ASN,196640
-IP-ASN,56805
 IP-ASN,28763
 IP-ASN,212769
 IP-ASN,201821

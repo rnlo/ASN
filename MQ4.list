@@ -1,7 +1,7 @@
 # 🇲🇶MQASN Generated from https://bgp.he.net/country/MQ
-# Updated at UTC 2026-12-16 18:37:28
+# Updated at UTC 2026-12-17 14:51:23
 # IPv4 Only
-# Total lines: 7
+# Total lines: 8
 # https://github.com/rnlo/ASN
 IP-ASN,51110
 IP-ASN,20776
@@ -10,3 +10,4 @@ IP-ASN,60046
 IP-ASN,401295
 IP-ASN,47798
 IP-ASN,394873
+IP-ASN,203002

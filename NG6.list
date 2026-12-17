@@ -1,5 +1,5 @@
 # 🇳🇬NGASN Generated from https://bgp.he.net/country/NG
-# Updated at UTC 2026-12-16 18:32:17
+# Updated at UTC 2026-12-17 14:46:01
 # IPv6 Only
 # Total lines: 48
 # https://github.com/rnlo/ASN
@@ -7,12 +7,12 @@ IP-ASN,37282
 IP-ASN,329215
 IP-ASN,214354
 IP-ASN,29465
-IP-ASN,36873
 IP-ASN,37148
+IP-ASN,36873
 IP-ASN,36932
 IP-ASN,36940
-IP-ASN,29091
 IP-ASN,30988
+IP-ASN,29091
 IP-ASN,16284
 IP-ASN,37480
 IP-ASN,37088

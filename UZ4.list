@@ -1,7 +1,7 @@
 # 🇺🇿UZASN Generated from https://bgp.he.net/country/UZ
-# Updated at UTC 2026-12-16 18:33:38
+# Updated at UTC 2026-12-17 14:47:19
 # IPv4 Only
-# Total lines: 117
+# Total lines: 118
 # https://github.com/rnlo/ASN
 IP-ASN,28910
 IP-ASN,34250
@@ -72,6 +72,7 @@ IP-ASN,218948
 IP-ASN,218946
 IP-ASN,218934
 IP-ASN,218364
+IP-ASN,218260
 IP-ASN,216261
 IP-ASN,216087
 IP-ASN,216023
