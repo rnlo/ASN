@@ -1,5 +1,5 @@
 # 🇵🇹PTASN Generated from https://bgp.he.net/country/PT
-# Updated at UTC 2026-12-17 14:46:48
+# Updated at UTC 2026-12-18 14:32:21
 # IPv6 Only
 # Total lines: 66
 # https://github.com/rnlo/ASN
@@ -24,8 +24,8 @@ IP-ASN,12833
 IP-ASN,208457
 IP-ASN,3243
 IP-ASN,29615
-IP-ASN,12926
 IP-ASN,209874
+IP-ASN,12926
 IP-ASN,44222
 IP-ASN,199993
 IP-ASN,5533

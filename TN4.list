@@ -1,5 +1,5 @@
 # 🇹🇳TNASN Generated from https://bgp.he.net/country/TN
-# Updated at UTC 2026-12-17 14:48:40
+# Updated at UTC 2026-12-18 14:34:12
 # IPv4 Only
 # Total lines: 26
 # https://github.com/rnlo/ASN
@@ -16,7 +16,6 @@ IP-ASN,329563
 IP-ASN,328880
 IP-ASN,328394
 IP-ASN,37709
-IP-ASN,328897
 IP-ASN,328853
 IP-ASN,328307
 IP-ASN,31245
@@ -27,5 +26,6 @@ IP-ASN,329807
 IP-ASN,329268
 IP-ASN,329186
 IP-ASN,329071
+IP-ASN,328897
 IP-ASN,328414
 IP-ASN,327969
