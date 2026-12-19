@@ -1,7 +1,7 @@
 # 🇧🇼BWASN Generated from https://bgp.he.net/country/BW
-# Updated at UTC 2026-12-18 14:33:58
+# Updated at UTC 2026-12-19 13:46:41
 # IPv4 Only
-# Total lines: 30
+# Total lines: 31
 # https://github.com/rnlo/ASN
 IP-ASN,37678
 IP-ASN,37395
@@ -19,6 +19,7 @@ IP-ASN,37711
 IP-ASN,37257
 IP-ASN,37051
 IP-ASN,33781
+IP-ASN,329848
 IP-ASN,329713
 IP-ASN,329301
 IP-ASN,329185

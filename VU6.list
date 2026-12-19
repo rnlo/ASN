@@ -1,9 +1,10 @@
 # 🇻🇺VUASN Generated from https://bgp.he.net/country/VU
-# Updated at UTC 2026-12-18 14:35:32
+# Updated at UTC 2026-12-19 13:48:37
 # IPv6 Only
-# Total lines: 5
+# Total lines: 6
 # https://github.com/rnlo/ASN
 IP-ASN,23959
+IP-ASN,9249
 IP-ASN,43357
 IP-ASN,136996
 IP-ASN,132797
