@@ -1,7 +1,7 @@
 # 🇬🇪GEASN Generated from https://bgp.he.net/country/GE
-# Updated at UTC 2026-12-19 13:44:51
+# Updated at UTC 2026-12-20 13:57:44
 # IPv4 Only
-# Total lines: 157
+# Total lines: 159
 # https://github.com/rnlo/ASN
 IP-ASN,198150
 IP-ASN,35805
@@ -125,6 +125,8 @@ IP-ASN,218688
 IP-ASN,218656
 IP-ASN,218574
 IP-ASN,218025
+IP-ASN,217860
+IP-ASN,217836
 IP-ASN,215647
 IP-ASN,215594
 IP-ASN,214049
