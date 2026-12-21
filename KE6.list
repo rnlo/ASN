@@ -1,7 +1,7 @@
 # 🇰🇪KEASN Generated from https://bgp.he.net/country/KE
-# Updated at UTC 2026-12-20 13:57:10
+# Updated at UTC 2026-12-21 17:24:43
 # IPv6 Only
-# Total lines: 93
+# Total lines: 94
 # https://github.com/rnlo/ASN
 IP-ASN,328977
 IP-ASN,329583
@@ -85,6 +85,7 @@ IP-ASN,329409
 IP-ASN,328739
 IP-ASN,328201
 IP-ASN,37354
+IP-ASN,329859
 IP-ASN,329849
 IP-ASN,329843
 IP-ASN,329816
