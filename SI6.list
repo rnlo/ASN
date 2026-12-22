@@ -1,7 +1,7 @@
 # 🇸🇮SIASN Generated from https://bgp.he.net/country/SI
-# Updated at UTC 2026-12-21 17:24:33
+# Updated at UTC 2026-12-22 15:25:24
 # IPv6 Only
-# Total lines: 82
+# Total lines: 83
 # https://github.com/rnlo/ASN
 IP-ASN,62255
 IP-ASN,3212
@@ -61,6 +61,7 @@ IP-ASN,200097
 IP-ASN,199971
 IP-ASN,199612
 IP-ASN,198827
+IP-ASN,197944
 IP-ASN,197441
 IP-ASN,197209
 IP-ASN,57532

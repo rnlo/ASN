@@ -1,7 +1,7 @@
 # 🇧🇪BEASN Generated from https://bgp.he.net/country/BE
-# Updated at UTC 2026-12-21 17:24:08
+# Updated at UTC 2026-12-22 15:24:57
 # IPv6 Only
-# Total lines: 160
+# Total lines: 161
 # https://github.com/rnlo/ASN
 IP-ASN,213241
 IP-ASN,48185
@@ -102,6 +102,7 @@ IP-ASN,208655
 IP-ASN,208270
 IP-ASN,206883
 IP-ASN,206677
+IP-ASN,206665
 IP-ASN,204120
 IP-ASN,201189
 IP-ASN,201050

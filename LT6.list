@@ -1,5 +1,5 @@
 # 🇱🇹LTASN Generated from https://bgp.he.net/country/LT
-# Updated at UTC 2026-12-21 17:24:46
+# Updated at UTC 2026-12-22 15:25:36
 # IPv6 Only
 # Total lines: 89
 # https://github.com/rnlo/ASN
@@ -33,8 +33,8 @@ IP-ASN,51172
 IP-ASN,21211
 IP-ASN,16125
 IP-ASN,62179
-IP-ASN,24852
 IP-ASN,39067
+IP-ASN,24852
 IP-ASN,201341
 IP-ASN,59939
 IP-ASN,202085
