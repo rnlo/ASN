@@ -1,5 +1,5 @@
 # 🇳🇴NOASN Generated from https://bgp.he.net/country/NO
-# Updated at UTC 2026-12-22 15:25:02
+# Updated at UTC 2026-12-23 15:21:03
 # IPv4 Only
 # Total lines: 295
 # https://github.com/rnlo/ASN
@@ -17,9 +17,9 @@ IP-ASN,44431
 IP-ASN,5377
 IP-ASN,49788
 IP-ASN,12996
-IP-ASN,28824
-IP-ASN,203779
 IP-ASN,57829
+IP-ASN,203779
+IP-ASN,28824
 IP-ASN,25400
 IP-ASN,8896
 IP-ASN,57381
