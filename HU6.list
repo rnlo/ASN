@@ -1,13 +1,13 @@
 # 🇭🇺HUASN Generated from https://bgp.he.net/country/HU
-# Updated at UTC 2026-12-23 15:21:18
+# Updated at UTC 2026-12-24 15:15:15
 # IPv6 Only
-# Total lines: 110
+# Total lines: 111
 # https://github.com/rnlo/ASN
 IP-ASN,50144
 IP-ASN,12301
 IP-ASN,8462
-IP-ASN,5483
 IP-ASN,29278
+IP-ASN,5483
 IP-ASN,215366
 IP-ASN,21334
 IP-ASN,47169
@@ -88,6 +88,7 @@ IP-ASN,42371
 IP-ASN,3314
 IP-ASN,2547
 IP-ASN,25274
+IP-ASN,217810
 IP-ASN,214059
 IP-ASN,213155
 IP-ASN,210772

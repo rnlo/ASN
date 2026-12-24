@@ -1,5 +1,5 @@
 # 🇨🇳TWASN Generated from https://bgp.he.net/country/TW
-# Updated at UTC 2026-12-23 15:20:53
+# Updated at UTC 2026-12-24 15:14:48
 # IPv6 Only
 # Total lines: 192
 # https://github.com/rnlo/ASN
@@ -32,8 +32,8 @@ IP-ASN,131630
 IP-ASN,131149
 IP-ASN,10135
 IP-ASN,7481
-IP-ASN,17709
 IP-ASN,150766
+IP-ASN,17709
 IP-ASN,9244
 IP-ASN,7483
 IP-ASN,63900
