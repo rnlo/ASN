@@ -1,7 +1,7 @@
 # 🇹🇭THASN Generated from https://bgp.he.net/country/TH
-# Updated at UTC 2026-12-24 15:14:40
+# Updated at UTC 2026-12-25 15:20:18
 # IPv6 Only
-# Total lines: 203
+# Total lines: 204
 # https://github.com/rnlo/ASN
 IP-ASN,45430
 IP-ASN,38082
@@ -11,8 +11,8 @@ IP-ASN,45629
 IP-ASN,38040
 IP-ASN,132876
 IP-ASN,58955
-IP-ASN,56309
 IP-ASN,4621
+IP-ASN,56309
 IP-ASN,45796
 IP-ASN,45458
 IP-ASN,59238
@@ -205,4 +205,5 @@ IP-ASN,401819
 IP-ASN,38443
 IP-ASN,218811
 IP-ASN,205977
+IP-ASN,201288
 IP-ASN,138547
