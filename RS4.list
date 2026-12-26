@@ -1,5 +1,5 @@
 # 🇷🇸RSASN Generated from https://bgp.he.net/country/RS
-# Updated at UTC 2026-12-25 15:21:13
+# Updated at UTC 2026-12-26 14:34:52
 # IPv4 Only
 # Total lines: 167
 # https://github.com/rnlo/ASN
@@ -95,6 +95,7 @@ IP-ASN,199315
 IP-ASN,198753
 IP-ASN,198360
 IP-ASN,197423
+IP-ASN,15832
 IP-ASN,12823
 IP-ASN,8771
 IP-ASN,8270
@@ -168,5 +169,4 @@ IP-ASN,198961
 IP-ASN,198273
 IP-ASN,198237
 IP-ASN,196886
-IP-ASN,15832
 IP-ASN,13091

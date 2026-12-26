@@ -1,6 +1,6 @@
 # 🇦🇱ALASN Generated from https://bgp.he.net/country/AL
-# Updated at UTC 2026-12-25 15:21:58
-# Total lines: 127
+# Updated at UTC 2026-12-26 14:35:39
+# Total lines: 128
 # https://github.com/rnlo/ASN
 IP-ASN,210464
 IP-ASN,198890
@@ -129,3 +129,4 @@ IP-ASN,197445
 IP-ASN,197362
 IP-ASN,196838
 IP-ASN,12783
+IP-ASN,217698

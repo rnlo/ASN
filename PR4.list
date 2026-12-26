@@ -1,5 +1,5 @@
 # 🇵🇷PRASN Generated from https://bgp.he.net/country/PR
-# Updated at UTC 2026-12-25 15:22:10
+# Updated at UTC 2026-12-26 14:35:51
 # IPv4 Only
 # Total lines: 100
 # https://github.com/rnlo/ASN
@@ -48,7 +48,6 @@ IP-ASN,395902
 IP-ASN,394963
 IP-ASN,3838
 IP-ASN,36064
-IP-ASN,29857
 IP-ASN,27213
 IP-ASN,23534
 IP-ASN,22888
@@ -97,6 +96,7 @@ IP-ASN,394590
 IP-ASN,393937
 IP-ASN,30440
 IP-ASN,30294
+IP-ASN,29857
 IP-ASN,26027
 IP-ASN,19163
 IP-ASN,14957

@@ -1,6 +1,6 @@
 # 🇩🇰DKASN Generated from https://bgp.he.net/country/DK
-# Updated at UTC 2026-12-25 15:20:22
-# Total lines: 358
+# Updated at UTC 2026-12-26 14:33:55
+# Total lines: 359
 # https://github.com/rnlo/ASN
 IP-ASN,42541
 IP-ASN,39642
@@ -248,6 +248,7 @@ IP-ASN,29139
 IP-ASN,29100
 IP-ASN,24584
 IP-ASN,219546
+IP-ASN,217736
 IP-ASN,216313
 IP-ASN,215874
 IP-ASN,215541
