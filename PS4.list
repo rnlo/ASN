@@ -1,5 +1,5 @@
 # 🇵🇸PSASN Generated from https://bgp.he.net/country/PS
-# Updated at UTC 2026-12-27 14:59:57
+# Updated at UTC 2026-12-28 18:21:16
 # IPv4 Only
 # Total lines: 51
 # https://github.com/rnlo/ASN
@@ -11,6 +11,7 @@ IP-ASN,211057
 IP-ASN,48966
 IP-ASN,51336
 IP-ASN,47253
+IP-ASN,47154
 IP-ASN,215886
 IP-ASN,20719
 IP-ASN,52145
@@ -35,7 +36,6 @@ IP-ASN,57704
 IP-ASN,51737
 IP-ASN,51440
 IP-ASN,50330
-IP-ASN,47154
 IP-ASN,42506
 IP-ASN,42314
 IP-ASN,29310

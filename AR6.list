@@ -1,5 +1,5 @@
 # 🇦🇷ARASN Generated from https://bgp.he.net/country/AR
-# Updated at UTC 2026-12-27 14:56:57
+# Updated at UTC 2026-12-28 18:18:16
 # IPv6 Only
 # Total lines: 451
 # https://github.com/rnlo/ASN
@@ -73,7 +73,6 @@ IP-ASN,10617
 IP-ASN,64118
 IP-ASN,64103
 IP-ASN,61520
-IP-ASN,61493
 IP-ASN,28114
 IP-ASN,27976
 IP-ASN,272066
@@ -82,6 +81,7 @@ IP-ASN,265798
 IP-ASN,264765
 IP-ASN,263791
 IP-ASN,61504
+IP-ASN,61493
 IP-ASN,52317
 IP-ASN,52300
 IP-ASN,28075

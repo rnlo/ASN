@@ -1,5 +1,5 @@
 # 🇮🇷IRASN Generated from https://bgp.he.net/country/IR
-# Updated at UTC 2026-12-27 14:57:18
+# Updated at UTC 2026-12-28 18:18:37
 # IPv6 Only
 # Total lines: 167
 # https://github.com/rnlo/ASN
@@ -27,8 +27,8 @@ IP-ASN,48147
 IP-ASN,47376
 IP-ASN,44400
 IP-ASN,34918
-IP-ASN,204203
 IP-ASN,44285
+IP-ASN,204203
 IP-ASN,204104
 IP-ASN,200370
 IP-ASN,197207
