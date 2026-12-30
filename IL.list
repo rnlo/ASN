@@ -1,6 +1,6 @@
 # 🇮🇱ILASN Generated from https://bgp.he.net/country/IL
-# Updated at UTC 2026-12-29 16:04:44
-# Total lines: 351
+# Updated at UTC 2026-12-30 15:48:21
+# Total lines: 352
 # https://github.com/rnlo/ASN
 IP-ASN,8551
 IP-ASN,13150
@@ -257,6 +257,7 @@ IP-ASN,218875
 IP-ASN,218872
 IP-ASN,218870
 IP-ASN,218269
+IP-ASN,218121
 IP-ASN,218027
 IP-ASN,217990
 IP-ASN,216429
