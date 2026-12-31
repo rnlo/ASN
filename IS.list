@@ -1,6 +1,6 @@
 # 🇮🇸ISASN Generated from https://bgp.he.net/country/IS
-# Updated at UTC 2026-12-30 15:50:01
-# Total lines: 74
+# Updated at UTC 2026-12-31 15:55:31
+# Total lines: 75
 # https://github.com/rnlo/ASN
 IP-ASN,12969
 IP-ASN,44735
@@ -35,6 +35,7 @@ IP-ASN,44644
 IP-ASN,39532
 IP-ASN,31441
 IP-ASN,219430
+IP-ASN,217692
 IP-ASN,215823
 IP-ASN,214144
 IP-ASN,212926
