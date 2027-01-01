@@ -1,7 +1,7 @@
 # 🇲🇽MXASN Generated from https://bgp.he.net/country/MX
-# Updated at UTC 2026-12-31 15:53:25
+# Updated at UTC 2027-01-01 16:13:12
 # IPv6 Only
-# Total lines: 345
+# Total lines: 346
 # https://github.com/rnlo/ASN
 IP-ASN,28458
 IP-ASN,272403
@@ -297,6 +297,7 @@ IP-ASN,28456
 IP-ASN,28455
 IP-ASN,28443
 IP-ASN,28400
+IP-ASN,275555
 IP-ASN,275550
 IP-ASN,274458
 IP-ASN,274446
